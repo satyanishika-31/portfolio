@@ -6,7 +6,7 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
-
+/public/documents/
 my-app/public/images/profile/image.png
 my-app/public/documents/
 node_modules
